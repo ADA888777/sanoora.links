@@ -1,27 +1,25 @@
-# سانورا — صفحة الروابط
+# سانورا | صفحة الروابط
 
-صفحة روابط واحدة (link in bio) لأكاديمية سانورا للغات، مبنية بملف HTML واحد بدون أي إطار عمل أو اعتماديات.
+صفحة الروابط اللي في بايو تيك توك وإنستقرام، بهوية سانورا الجديدة.
 
-الرابط المباشر: https://ada888777.github.io/sanoora.links/
+الرابط المباشر: https://sanoora-links.pages.dev/
 
-## الروابط الموجودة في الصفحة
+## الروابط
 
-المتجر: قسم الدورات في الموقع الرسمي https://sanoora.pages.dev/
+- الدورات: https://sanoora.pages.dev/
+- منصة النطق: https://sanoora-platform.pages.dev/
+- لعبة السبعة أيام: https://flat-shadow-3608.shamkory930.workers.dev/
+- تيك توك: https://www.tiktok.com/@sanore88
+- إنستقرام: https://www.instagram.com/saono.ra/
+- الدعم على تليجرام: https://t.me/Ada778877
 
-منصة سانورا للنطق (الأصوات اللي يغلط فيها العرب، الشرح مجاني): https://sanoora-platform.pages.dev/
+## الملفات
 
-لعبة السبعة أيام: https://flat-shadow-3608.shamkory930.workers.dev/
+- `index.html` الصفحة كاملة، وكل الروابط داخل وسم `main`
+- `fonts` خطي Changa وIBM Plex Sans Arabic، محفوظة هنا فما تعتمد الصفحة على موقع ثاني
+- `og.png` الصورة اللي تظهر لما ينرسل الرابط في محادثة
+- `icon.png` أيقونة الصفحة
 
-تيك توك: https://www.tiktok.com/@sanore88
+## النشر
 
-انستقرام: https://www.instagram.com/saono.ra/
-
-الدعم الفني على تليجرام: https://t.me/Ada778877
-
-## كيف تعدّل الروابط
-
-كل الروابط موجودة في ملف index.html، وفوق كل واحد منها تعليق يبدأ بكلمة «عدّل» وعددها ستة مواضع فقط. الشعار مضمّن داخل الملف بصيغة base64 فلا يحتاج أي استضافة خارجية، وفيه بديل نصي يظهر تلقائيًا لو فشل التحميل.
-
-## ملاحظات تقنية
-
-الصفحة عربية بالكامل باتجاه RTL وتستخدم خط Tajawal من Google Fonts. زر المشاركة يعتمد على navigator.share مع بديل نسخ الرابط إلى الحافظة. الصفحة تدعم prefers-reduced-motion وحدود تركيز واضحة للتنقل بلوحة المفاتيح. النشر يتم عبر GitHub Pages من الفرع main.
+أي تعديل في الفرع `main` ينزل لحاله على Cloudflare Pages.
